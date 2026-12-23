@@ -1,0 +1,5 @@
+# В каталоге загрузок запрещено выполнение скриптов — только изображения
+<FilesMatch "\.(php|phtml|phar|php\d)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI
